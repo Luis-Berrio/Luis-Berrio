@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Luis 👋
 
-<!--
-**Luis-Berrio/Luis-Berrio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack Jr en Bogotá. Terminé materias de Ingeniería de Sistemas.
 
-Here are some ideas to get you started:
+## Experiencia destacada
+- Migré a web un sistema de gestión de bodegas (WMS) de escritorio, usado en 9 países.
+- Fui el único desarrollador de la migración durante 8 meses.
+- Optimicé el aplicativo y la migración permitió reducir costos en AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+**Backend:** Java, Spring Boot, Node.js
+**Frontend:** Angular, React, TypeScript
+
+## Proyectos
+- [optiland](https://github.com/Luis-Berrio/optiland): front y back de la web de Optiland
+
+## Contacto
+- LinkedIn: (tu enlace)
+- Correo: (tu correo)
