@@ -4,7 +4,6 @@ Desarrollador Full Stack Jr en Bogotá. Terminé materias de Ingeniería de Sist
 
 ## Experiencia destacada
 - Migré a web un sistema de gestión de bodegas (WMS) de escritorio, usado en 9 países.
-- Fui el único desarrollador de la migración durante 8 meses.
 - Optimicé el aplicativo y la migración permitió reducir costos en AWS.
 
 ## Tecnologías
